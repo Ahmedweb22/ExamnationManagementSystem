@@ -52,17 +52,22 @@ namespace ExamnationManagementSystem
                     }
                     else if( type == 3)
                     {
-                        for(int j=0; j < 4; j++)
-                        {
-                            Console.WriteLine($"Enter option {j + 1}:");
-                            option[j] = Console.ReadLine();
-                            Console.WriteLine("Enter Correct Answer:");
+                       
+                        Console.WriteLine($"Enter option1:");
+                        option[0] = Console.ReadLine();
+                        Console.WriteLine($"Enter option2:");
+                        option[1] = Console.ReadLine();
+                        Console.WriteLine($"Enter option3:");
+                        option[2] = Console.ReadLine();
+                        Console.WriteLine($"Enter option4:");
+                        option[3] = Console.ReadLine();
+                        Console.WriteLine("Enter Correct Answer:");
                             correctAnswer = Console.ReadLine();
                             Console.WriteLine("Enter mark:");
                             mark = Convert.ToInt32(Console.ReadLine());
                             MultipleChoiceQuestion question = new(text, level, mark, correctAnswer , option);
                             exam.AddQuestion(question);
-                        }
+                        
                     }
                     else
                     {
